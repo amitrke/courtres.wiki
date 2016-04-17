@@ -2,10 +2,17 @@
 
 Features Planned
 
-* Admin Screen - Create User [ Done ] 
-* User Screen
-** Checkout [MVP]
-** Change Password, Name [V2]
-** Reserve Court for self and others.
++ Admin Screen - Create User [ Done ]
+  + Logout
++ User Screen
+  + Checkout [MVP]
+  + Change Password, Name [MVP]
+  + Reserve Court for self and others. [MVP]
++ Board
+  + Initialize board with the correct time selected slots.
 
-* Logout 
+
+Test Cases
++ Data Setup
+  + All courts have same start and end time for courts.
+  + Courts have different start and end time for courts.
